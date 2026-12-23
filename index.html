@@ -1,0 +1,145 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAD70lEQVR4nO3bPU4cQRSFUWyxATJkkbIFi4y1O2MlFhkbIHBgqTQC0wxzq6tetc/JzI9prj7eWJb4dnf/8wou9X32A7A2AREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERCR69kP0N/Lw/Obt9w83U55kjpeHp53GuFoAb2v5382YI2DBLS91Ol7/4drNPKnaO2ALliqfcrxSppyfZcMqMtShzlLc1+1Vwpov6VWPEtF/rW3QEAjl6p/lop009QNaPpSpc7S9DU+Ui6ggktNLKngGm9UCajXUr9+XD/+fj3njRcY9gJXv5tmckAduznzA7qUdLXPWVqom2ZOQMO62f6UImep7xq9fkLONDSgid1s/z1TzlK1NS4z4mvXX2rkWaq/xpfs+BCLLrXfWeqiSDdNrac5NX2p7iUlpq/xkXKPVXCp7i9wl33pmqo8X/2l/hpzllZZ42p6QAst9cYeZ2nFNeY88YpLbQjP0tJrTHj0pffa9qWzdIwdjvA91LRxlo6Rzl9+rYeIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIhcz36Abh5/v26/69eP43yzdSy/6UY3Gx951JjOX6OXVXcMl2qffoySxnfTLDZf96WWPksTu2nWmGzMUqucpQrdNJb65OvWialUN02VdU6VWmr6WSq1xnuFAuq11M3T7ekfXx6eu/y1g0vaaY3u5ge091Knb+8S064vcKt000wLaMpS7YOrnaXlumkmBNRlrHCpImdp3W6a+S9hX7LHUuPP0gG6adYIaMxSu56ljip005QOaOJS3c9SrlQ3TcWASi01vaRSa7xXKKDiS3V/gTv/y1U2P6BVljq131labo1pAS231D/1OkvrrjE6oHWX+tQFZ+kAawwK6ABLne/Ts3SkNfYN6EhLXebm6bbOfwTs4dvd/c/Zz8DC/FoPEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEfkDPNA9Mn28g7EAAAAASUVORK5CYII="><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAD70lEQVR4nO3bPU4cQRSFUWyxATJkkbIFi4y1O2MlFhkbIHBgqTQC0wxzq6tetc/JzI9prj7eWJb4dnf/8wou9X32A7A2AREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERCR69kP0N/Lw/Obt9w83U55kjpeHp53GuFoAb2v5382YI2DBLS91Ol7/4drNPKnaO2ALliqfcrxSppyfZcMqMtShzlLc1+1Vwpov6VWPEtF/rW3QEAjl6p/lop009QNaPpSpc7S9DU+Ui6ggktNLKngGm9UCajXUr9+XD/+fj3njRcY9gJXv5tmckAduznzA7qUdLXPWVqom2ZOQMO62f6UImep7xq9fkLONDSgid1s/z1TzlK1NS4z4mvXX2rkWaq/xpfs+BCLLrXfWeqiSDdNrac5NX2p7iUlpq/xkXKPVXCp7i9wl33pmqo8X/2l/hpzllZZ42p6QAst9cYeZ2nFNeY88YpLbQjP0tJrTHj0pffa9qWzdIwdjvA91LRxlo6Rzl9+rYeIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIhcz36Abh5/v26/69eP43yzdSy/6UY3Gx951JjOX6OXVXcMl2qffoySxnfTLDZf96WWPksTu2nWmGzMUqucpQrdNJb65OvWialUN02VdU6VWmr6WSq1xnuFAuq11M3T7ekfXx6eu/y1g0vaaY3u5ge091Knb+8S064vcKt000wLaMpS7YOrnaXlumkmBNRlrHCpImdp3W6a+S9hX7LHUuPP0gG6adYIaMxSu56ljip005QOaOJS3c9SrlQ3TcWASi01vaRSa7xXKKDiS3V/gTv/y1U2P6BVljq131labo1pAS231D/1OkvrrjE6oHWX+tQFZ+kAawwK6ABLne/Ts3SkNfYN6EhLXebm6bbOfwTs4dvd/c/Zz8DC/FoPEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEfkDPNA9Mn28g7EAAAAASUVORK5CYII=">
+<title>AreaDetail</title>
+<meta name="claude:search" content="A land measuring tool for one field with 3 to 6 sides. Enter side lengths, directions and diagonals to get the area in Bigha, Katha and Dhur, a map of the plot, a saved image and a WhatsApp message. Village units can be edited.">
+<style>
+
+
+:root{--bg:#fff7d6;--card:#fff;--ink:#000;--line:#4a4a4a;--acc:#0a5c2b;--on:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-mode=dark]{--bg:#1c2536;--card:#26324a;--ink:#dfe6f2;--line:#43516e;--acc:#8ab4f8;--on:#10182a;color-scheme:dark}
+button{transition:transform .12s,filter .12s;cursor:pointer}button:active{transform:scale(.93);filter:brightness(1.2)}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+[id^=t-]:not([hidden]),#st:not([hidden]),#mapbox:not([hidden]),#cm:not([hidden]),#cr p,#fo p,#ans.go{animation:in .25s ease-out}
+details[open]>:not(summary){animation:in .25s ease-out}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#splash{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);animation:bye .4s 2.6s forwards}@keyframes bye{to{opacity:0;visibility:hidden}}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}nav button{background:var(--card);color:var(--ink);border:1px solid var(--ink)}nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.h{display:flex;gap:6px;align-items:center}.h span{flex:1;overflow-wrap:anywhere}.h button{width:auto}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:460px;margin:auto;padding:14px}h1{font-size:1.5rem;margin:4px 0 12px}h2{font-size:1.05rem;margin:0 0 8px}
+section,details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px}
+input,select,button,.wa{font:inherit;width:100%;min-width:0;padding:9px;margin:3px 0;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button,.wa{display:block;background:var(--acc);color:var(--on);font-weight:600;text-align:center;text-decoration:none}
+.r{display:grid;grid-template-columns:1fr 1fr;gap:6px}canvas{width:100%;border-radius:8px}.big{font-size:1.5rem;font-weight:700}summary{font-weight:600}[hidden]{display:none}
+</style></head><body><div id="splash"><svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg><h2>AreaDetail</h2><p>Developed by Afzal</p></div><main>
+<div class="h"><h1 style="flex:1">AreaDetail</h1><button id="theme" style="width:auto"></button><button id="gear" aria-label="Settings" style="width:auto;font-size:1.4rem">⚙</button></div><section id="st" hidden><button id="back">← Back</button><h2>Settings: units</h2><div id="set"></div>
+<h2>Add a unit</h2><input id="nn" placeholder="Unit name"><div class="r"><select id="nt"><option value="len">Length (value in feet)</option><option value="area">Area (value in sq ft)</option></select><input id="nv" type="number" placeholder="Value"></div>
+<button id="add">Add unit</button><button id="reset">Reset to default units</button><h2>Remove a unit</h2><select id="rm" aria-label="Unit to remove"></select><button id="del">Remove unit</button></section><nav><button data-t="map" aria-pressed="true">🗺 Map</button><button data-t="conv" aria-pressed="false">🔁 Convert</button><button data-t="calc" aria-pressed="false">🧮 Calculator</button></nav><div id="t-map">
+<details><summary>📝 Field details</summary><div class="r"><input id="khata" placeholder="Khata no."><input id="khesra" placeholder="Khesra no."></div><input id="extra" placeholder="Extra note"></details>
+<section><label>Method<select id="mode"><option value="m">📏 Enter measurements</option><option value="p">📷 Trace from photo</option><option value="d">📋 Detail</option></select></label>
+<div id="det" hidden><input id="x0" placeholder="👤 Owner name" aria-label="👤 Owner name"><input id="x1" placeholder="🏡 Village" aria-label="🏡 Village"><input id="x2" placeholder="⬆ North: whose land / road" aria-label="⬆ North: whose land / road"><input id="x3" placeholder="⬇ South: whose land / road" aria-label="⬇ South: whose land / road"><input id="x4" placeholder="➡ East: whose land / road" aria-label="➡ East: whose land / road"><input id="x5" placeholder="⬅ West: whose land / road" aria-label="⬅ West: whose land / road"></div><div id="photo" hidden><p>Upload a straight, uncropped-shape map screenshot (north at top). Tap every corner of your field in order around it. Then pick two corners and enter the real ground distance between them.</p>
+<input id="file" type="file" accept="image/*" aria-label="Map photo"><canvas id="ph" width="0" height="0"></canvas><div class="r"><button id="undo">↩ Undo corner</button><button id="clear">🗑 Clear corners</button></div>
+<div class="r"><label>From corner<select id="c1"></select></label><label>To corner<select id="c2"></select></label></div>
+<input id="rl" type="number" inputmode="decimal" placeholder="Distance between these corners" aria-label="Distance"></div></section>
+<section id="man"><h2>Measurements</h2><div class="r"><label>Sides<select id="count"><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label></div>
+<p>Walk around the field and enter sides in order. Corner 1 is where side 1 starts.</p><div id="sides"></div><div id="diags"></div></section>
+<section><label>Length unit<select id="lu"></select></label><h2>Area</h2><label>Show as<select id="au"></select></label><div id="out" aria-live="polite"></div></section>
+<section><h2>Map</h2><button id="show">🗺 Show map</button><div id="mapbox" hidden><canvas id="map" width="900" height="1160" aria-label="Field map"></canvas>
+<button id="save" hidden>💾 Save image to phone</button><a class="wa" id="wa" target="_blank" rel="noopener">💬 Send text on WhatsApp</a>
+<p id="msg">To send the map, save the image, then attach it in WhatsApp.</p></div></section>
+<section><h2>Recent measurements (24 hours)</h2><button id="keepm">⭐ Save this measurement</button><div id="hm"></div></section></div>
+<div id="t-conv" hidden><section><div class="r"><label>From<select id="cu"></select></label><label>To<select id="ct"></select></label></div><input id="cv" type="number" inputmode="decimal" placeholder="Enter value" aria-label="Value"><button id="go">Convert</button><div id="cr" aria-live="polite"></div><button id="keepc">⭐ Save this conversion</button></section><section><h2>Recent conversions (24 hours)</h2><div id="hc"></div></section></div>
+<div id="t-calc" hidden><section><input id="ex" inputmode="none" aria-label="Calculation"><p class="big" id="ans">0</p><div class="keys" id="keys"></div><button id="cmb">Conversion method</button><div id="cm" hidden><label>From<select id="fa"></select></label><label>To<select id="fb"></select></label><div id="fo"></div></div></section><section><h2>Recent calculations (24 hours)</h2><div id="hk"></div></section></div>
+
+</main><script>
+const $=i=>document.getElementById(i),E=['East','North','West','South'];
+const DEF={len:{Kadi:.66,Haath:1.5,Feet:1,Meter:3.28084,Latha:9.75},area:{},dhur:95.0625,dk:20,kb:20};
+let U=structuredClone(DEF),dl;
+try{U=Object.assign(U,JSON.parse(localStorage.getItem('units2'))||{})}catch(e){}
+const keep=()=>{try{localStorage.setItem('units2',JSON.stringify(U))}catch(e){}};
+const fm=x=>(+x.toFixed(2)).toLocaleString('en-IN');
+const areas=()=>({'Dhur':U.dhur,'Katha':U.dhur*U.dk,'Bigha':U.dhur*U.dk*U.kb,'Square feet':1,...U.area});
+function opts(el,list){const v=el.value;el.replaceChildren(...list.map(t=>new Option(t,t)));if(list.includes(v))el.value=v}
+function settings(){opts($('rm'),[...Object.keys(U.len).filter(k=>k!='Feet'&&k!='Kadi'),...Object.keys(U.area)]);const rows=[['1 Dhur in sq ft','dhur'],['Dhur in 1 Katha','dk'],['Katha in 1 Bigha','kb']].map(([t,k])=>[t,U,k]);
+for(const k in U.len)if(k!='Feet')rows.push(['1 '+k+' in feet',U.len,k]);for(const k in U.area)rows.push(['1 '+k+' in sq ft',U.area,k]);
+$('set').replaceChildren(...rows.map(([t,o,k])=>{const l=document.createElement('label'),i=document.createElement('input');l.textContent=t;i.type='number';i.value=o[k];i.oninput=()=>{if(+i.value>0){o[k]=+i.value;keep();calc()}};l.append(i);return l}));
+opts($('lu'),Object.keys(U.len));opts($('au'),['Bigha-Katha-Dhur',...Object.keys(areas())])}
+function build(){const n=+$('count').value,old={};document.querySelectorAll('#sides [id],#diags [id]').forEach(e=>old[e.id]=e.value);
+$('sides').innerHTML=Array.from({length:n},(_,i)=>`<div class="r"><input id="s${i}" type="number" inputmode="decimal" placeholder="Side ${i+1} length" aria-label="Side ${i+1} length"><select id="d${i}" aria-label="Side ${i+1} direction">${E.map((d,j)=>`<option value="${j}"${j==Math.floor(i*4/n)?' selected':''}>${d} side</option>`).join('')}</select></div>`).join('');
+$('diags').innerHTML=Array.from({length:n-3},(_,i)=>`<input id="g${i}" type="number" inputmode="decimal" placeholder="Diagonal: corner 1 to corner ${i+3}">`).join('');
+for(const k in old)if($(k))$(k).value=old[k];calc()}
+function solve(s,g){const n=s.length;let P=[];
+if(n==3||g.every(x=>x>0)){const r=[0,s[0],...g,s[n-1]];let a=0;P=[[0,0],[s[0],0]];let A=0;
+for(let i=1;i<n-1;i++){const x=r[i],y=r[i+1],z=s[i];if(x+y<=z||x+z<=y||y+z<=x)return;const t=Math.acos((x*x+y*y-z*z)/(2*x*y));a+=t;A+=x*y*Math.sin(t)/2;P.push([y*Math.cos(a),y*Math.sin(a)])}
+return{P,A,est:false}}
+const m=Math.max(...s),sum=s.reduce((a,b)=>a+b);if(sum<=2*m)return;const big=s.indexOf(m),h=(x,R)=>Math.asin(Math.min(1,x/2/R));
+const out=s.reduce((a,x)=>a+h(x,m/2),0)<Math.PI,f=R=>out?s.reduce((a,x,i)=>a+(i==big?-1:1)*h(x,R),0):s.reduce((a,x)=>a+h(x,R),0)-Math.PI;
+let lo=m/2,hi=m;while(f(hi)>0!=out)hi*=2;for(let i=0;i<80;i++){const R=(lo+hi)/2;((f(R)>0)!=out)?lo=R:hi=R}
+let a=0;for(let i=0;i<n;i++){P.push([lo*Math.cos(a),lo*Math.sin(a)]);const t=2*h(s[i],lo);a+=out&&i==big?2*Math.PI-t:t}
+let A=0;P.forEach((p,i)=>{const q=P[(i+1)%n];A+=(p[0]*q[1]-q[0]*p[1])/2});return{P,A:Math.abs(A),est:true}}
+function areaText(a){const u=$('au').value;if(u!='Bigha-Katha-Dhur')return fm(a/areas()[u])+' '+u;
+const T=Math.round(a/U.dhur*100)/100,k=U.dk,b=k*U.kb;return Math.floor(T/b)+' Bigha '+Math.floor(T%b/k)+' Katha '+fm(T%k)+' Dhur'}
+let pts=[],img;
+function paint(){const v=$('ph'),x=v.getContext('2d');if(!img)return;x.drawImage(img,0,0,v.width,v.height);x.beginPath();pts.forEach(p=>x.lineTo(...p));if(pts.length>2)x.closePath();x.strokeStyle='#e00';x.lineWidth=v.width/250;x.stroke();x.font='bold '+v.width/28+'px sans-serif';pts.forEach((p,i)=>{x.fillStyle='#fc0';x.beginPath();x.arc(...p,v.width/90,0,7);x.fill();x.fillStyle='#000';x.fillText(i+1,p[0]+8,p[1]-8)})}
+function corners(){const l=pts.map((_,i)=>String(i+1));opts($('c1'),l);opts($('c2'),l);paint();calc()}
+function traced(f){const a=pts[$('c1').value-1],b=pts[$('c2').value-1],d=+$('rl').value*f;if(pts.length<3||!a||!b||!(d>0))return;const px=Math.hypot(a[0]-b[0],a[1]-b[1]);if(!px)return;const k=d/px,P=pts.map(([x,y])=>[x*k,-y*k]);let A=0;P.forEach((p,i)=>{const q=P[(i+1)%P.length];A+=(p[0]*q[1]-q[0]*p[1])/2});return{P,A:Math.abs(A),turn:A<0?-1:1,est:true}}
+function calc(){const det=$('mode').value=='d',ph=$('mode').value!='m';$('det').hidden=!det;$('photo').hidden=!ph;$('man').hidden=ph;
+const f=U.len[$('lu').value],T=ph&&traced(f),n=ph?pts.length:+$('count').value,m0=+$('count').value,raw0=[...Array(m0)].map((_,i)=>+$('s'+i).value),g=[...Array(m0-3)].map((_,i)=>+$('g'+i).value);
+const raw=ph?(T?T.P.map((p,i)=>{const q=T.P[(i+1)%n];return Math.hypot(q[0]-p[0],q[1]-p[1])/f}):[]):raw0;
+const ok=ph?!!T:raw.every(x=>x>0),res=ph?T:ok&&solve(raw.map(x=>x*f),g.map(x=>x*f));
+const info=det?['Owner','Village','North','South','East','West'].map((t,i)=>$('x'+i).value.trim()&&t+': '+$('x'+i).value.trim()).filter(Boolean):[];
+const H2=1160+(det?info.length*34+Math.ceil(n/2)*34+60:0);$('map').height=H2;const c=$('map').getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,900,H2);c.textAlign='center';c.fillStyle='#000';
+const text=(t,x,y,z=28,b='')=>{c.font=b+' '+z+'px sans-serif';c.fillText(t,x,y,860)};
+$('save').hidden=!res||!dl;$('wa').hidden=!res;
+if(!res){const m=ph?'Upload a photo, tap the corners and enter one distance.':ok?'These lengths cannot form this shape. Check sides and diagonals.':'Enter all side lengths to see the area and map.';$('out').textContent=m;text(m,450,550);return}
+const title='Khata: '+($('khata').value.trim()||'Nil')+'   Khesra: '+($('khesra').value.trim()||'Nil'),note=$('extra').value.trim(),at=areaText(res.A),warn=res.est?'Estimate only: it may be incorrect ('+(ph?'traced from photo':'diagonal not measured')+')':'';
+$('out').innerHTML='';for(const [t,cl] of [[at,'big'],[fm(res.A)+' sq ft'],[warn]]){const p=document.createElement('p');p.textContent=t;p.className=cl||'';$('out').append(p)}
+const kadi=raw.map(x=>fm(x*f/U.len.Kadi)+' Kadi'),dirs=raw.map((_,i)=>{if(!ph)return +$('d'+i).value;const p=res.P[i],q=res.P[(i+1)%n],a=Math.atan2(q[1]-p[1],q[0]-p[0])-res.turn*Math.PI/2;return (Math.round(a/(Math.PI/2))+8)%4});
+let P=res.P,turn=1;if(ph)turn=res.turn;else{for(let i=0;i<n;i++){const d=(dirs[(i+1)%n]-dirs[i]+4)%4;if(d==1)break;if(d==3){turn=-1;break}}
+P=P.map(([x,y])=>[x,y*turn]);const dx=P[1][0]-P[0][0],dy=P[1][1]-P[0][1],rot=dirs[0]*Math.PI/2-(Math.atan2(dy,dx)-turn*Math.PI/2);
+P=P.map(([x,y])=>[x*Math.cos(rot)-y*Math.sin(rot),x*Math.sin(rot)+y*Math.cos(rot)]);}
+const X=P.map(p=>p[0]),Y=P.map(p=>p[1]),x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y),k=Math.min(560/(x1-x0),600/(y1-y0));
+const S=P.map(([x,y])=>[450+(x-(x0+x1)/2)*k,550-(y-(y0+y1)/2)*k]);
+c.beginPath();S.forEach(p=>c.lineTo(...p));c.closePath();c.fillStyle='#cc7722';c.fill();c.strokeStyle='#0b5d1e';c.lineWidth=5;c.stroke();
+if(!ph&&!res.est&&n>3){c.setLineDash([12,10]);c.lineWidth=2;g.forEach((v,i)=>{c.beginPath();c.moveTo(...S[0]);c.lineTo(...S[i+2]);c.stroke()});c.setLineDash([])}
+c.fillStyle='#000';S.forEach((p,i)=>{const q=S[(i+1)%n],mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,L=Math.hypot(q[0]-p[0],q[1]-p[1]),s=turn,nx=-(q[1]-p[1])/L*s,ny=(q[0]-p[0])/L*s;
+const tx=Math.max(100,Math.min(800,mx+nx*75)),ty=my+ny*45;if(n>6)text('S'+(i+1)+': '+fm(raw[i]*f/U.len.Kadi),tx,ty+10,20,'bold');else{text('S'+(i+1)+' '+E[dirs[i]],tx,ty,24);text(kadi[i],tx,ty+30,26,'bold')}text(String(i+1),p[0],p[1]-8,24,'bold')});
+c.fillStyle='#0033cc';text(title,450,50,34,'bold');c.fillStyle='#000';text(note,450,95);text('N ↑',830,150,30,'bold');if(n>6)text('Side lengths in Kadi',450,140,24);text(at,450,970,38,'bold');text(fm(res.A)+' sq ft',450,1015);text(warn,450,1065,26,'bold');
+if(det){let y=1120;info.forEach(t=>{text(t,450,y,26);y+=34});y+=20;raw.forEach((v,i)=>text('S'+(i+1)+' '+E[dirs[i]]+': '+fm(v*f/U.len.Kadi)+' Kadi / '+fm(v*f)+' ft',i%2?675:225,y+Math.floor(i/2)*34,22))}
+text('Developed by Afzal',450,H2-35,34,'bold');
+const msg=[title,note,...info,...kadi.map((t,i)=>'Side '+(i+1)+' ('+E[dirs[i]]+'): '+t),'Area: '+at+' ('+fm(res.A)+' sq ft)',warn].filter(Boolean).join('\n');
+$('wa').href='https://wa.me/?text='+encodeURIComponent(msg)}
+document.addEventListener('input',e=>{if(e.target.closest('#set')||e.target.id=='file')return;e.target.id=='count'?build():calc()});
+$('add').onclick=()=>{const k=$('nn').value.trim(),v=+$('nv').value;if(k&&v>0&&!(k in U.len)&&!(k in areas())){U[$('nt').value][k]=v;keep();settings();calc();$('nn').value=$('nv').value=''}else $('nn').placeholder='Enter a new name and a value above 0'};
+$('del').onclick=()=>{const k=$('rm').value;if(!k)return;delete U.len[k];delete U.area[k];keep();settings();conv();calc()};
+const page=()=>{const on=location.hash=='#units';$('st').hidden=!on;$('gear').hidden=on;document.querySelector('nav').hidden=on;document.querySelectorAll('nav button').forEach(b=>$('t-'+b.dataset.t).hidden=on||b.getAttribute('aria-pressed')!='true');if(!on){conv();calc()}scrollTo(0,0)};
+$('gear').onclick=()=>{location.hash='units'};$('back').onclick=()=>{location.hash=''};addEventListener('hashchange',page);
+$('show').onclick=()=>{calc();$('mapbox').hidden=!$('mapbox').hidden;$('show').textContent=$('mapbox').hidden?'🗺 Show map':'🙈 Hide map'};
+function formula(){const L=lens(),A=ars(),all={...L,...A};opts($('fa'),Object.keys(all));const a=$('fa').value,g=a in L?L:A;opts($('fb'),Object.keys(g).filter(k=>k!=a));const b=$('fb').value,r=g[a]/g[b],big=r>=1,v=+(big?r:1/r).toFixed(6),op=big?' × ':' ÷ ';
+$('fo').replaceChildren(...[[b+' = '+a+op+v,'big'],['Example: 1 '+a+op+v+' = '+num(r)+' '+b]].map(([t,c])=>{const q=document.createElement('p');q.textContent=t;q.className=c||'';return q}))}
+$('fa').onchange=$('fb').onchange=formula;$('cmb').onclick=()=>{$('cm').hidden=!$('cm').hidden;formula()};
+$('reset').onclick=()=>{U=structuredClone(DEF);keep();settings();calc()};
+$('save').onclick=()=>$('map').toBlob(async b=>{try{await dl.save({filename:'field-map.png',data:b});$('msg').textContent='Image saved. Check Gallery or Downloads.'}catch(e){$('msg').textContent='Image was not saved. Try again, or take a screenshot.'}});
+$('file').onchange=e=>{const fl=e.target.files[0];if(!fl)return;const r=new FileReader();r.onload=()=>{const m=new Image();m.onload=()=>{img=m;$('ph').width=m.width;$('ph').height=m.height;pts=[];corners()};m.src=r.result};r.readAsDataURL(fl)};
+$('ph').onclick=e=>{const v=$('ph'),b=v.getBoundingClientRect(),first=pts.length<2;pts.push([(e.clientX-b.left)*v.width/b.width,(e.clientY-b.top)*v.height/b.height]);corners();if(first&&pts.length==2){$('c2').value='2';calc()}};
+$('undo').onclick=()=>{pts.pop();corners()};$('clear').onclick=()=>{pts=[];corners()};
+const DAY=864e5,load=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let H=(load('recent')||[]).filter(h=>Date.now()-h.t<DAY);
+function hist(){H=H.filter(h=>Date.now()-h.t<DAY);store('recent',H);for(const k of ['m','c','k'])$('h'+k).replaceChildren(...H.filter(h=>h.k==k).map(h=>{const d=document.createElement('div'),x=document.createElement('span');d.className='h';x.textContent=h.x;d.append(x);
+const btn=(t,fn)=>{const b=document.createElement('button');b.textContent=t;b.onclick=fn;d.append(b)};if(h.f)btn('Open',()=>{fill(h.f);scrollTo(0,0)});btn('🗑 Delete',()=>{H=H.filter(y=>y!==h);hist()});return d}))}
+const add=(k,x,f)=>{H.unshift({k,x,f,t:Date.now()});hist()};
+const form=()=>Object.fromEntries([...document.querySelectorAll('#t-map input:not([type=file]):not(#rl),#t-map select:not(#mode):not(#c1):not(#c2)')].map(e=>[e.id,e.value]));
+function fill(v){$('mode').value='m';if(v.count)$('count').value=v.count;build();for(const k in v)if($(k))$(k).value=v[k];calc()}
+$('keepm').onclick=()=>{if($('wa').hidden)return;add('m',[$('khata').value&&'Khata '+$('khata').value,$('khesra').value&&'Khesra '+$('khesra').value,$('out').textContent].filter(Boolean).join(', '),$('mode').value=='m'?form():null)};
+const lens=()=>{const L={...U.len,Inch:1/12,cm:1/30.48};delete L.Latha;return L},ars=()=>({...areas(),'Square meter':10.7639,Acre:43560,Decimal:435.6});
+const num=x=>(+x.toPrecision(8)).toLocaleString('en-IN',{maximumFractionDigits:6});
+function conv(){const L=lens(),A=ars();opts($('cu'),[...Object.keys(L),...Object.keys(A)]);const u=$('cu').value;opts($('ct'),Object.keys(u in L?L:A).filter(k=>k!=u));$('cr').replaceChildren()}
+$('cu').onchange=conv;$('cv').oninput=$('ct').onchange=()=>$('cr').replaceChildren();
+$('go').onclick=()=>{const v=$('cv').value,u=$('cu').value,t=$('ct').value,g=u in lens()?lens():ars(),q=document.createElement('p');q.className='big';q.textContent=v===''?'Enter a value first':v+' '+u+' = '+num(v*g[u]/g[t])+' '+t;$('cr').replaceChildren(q)};
+$('keepc').onclick=()=>{if($('cv').value!==''&&$('cr').textContent)add('c',$('cr').textContent)};
+function solveEx(t){const a=t.match(/\d*\.?\d+|[-+×÷()%]/g)||[];let i=0;
+const fac=()=>{const x=a[i++];if(x=='-')return -fac();let v;if(x=='('){v=sum();i++}else v=parseFloat(x);while(a[i]=='%'){i++;v/=100}return v};
+const term=()=>{let v=fac();while(a[i]=='×'||a[i]=='÷')v=a[i++]=='×'?v*fac():v/fac();return v};
+const sum=()=>{let v=term();while(a[i]=='+'||a[i]=='-')v=a[i++]=='+'?v+term():v-term();return v};
+const r=sum();return i==a.length?r:NaN}
+for(const k of ['C','(',')','÷','7','8','9','×','4','5','6','-','1','2','3','+','0','.','%','=','⌫']){const b=document.createElement('button');b.textContent=k;b.onclick=()=>{const e=$('ex');if(k=='C'){e.value='';$('ans').textContent='0'}else if(k=='⌫')e.value=e.value.slice(0,-1);else if(k=='='){const r=solveEx(e.value);if(Number.isFinite(r)){$('ans').textContent=num(r);add('k',e.value+' = '+num(r))}else $('ans').textContent='Check the calculation'}else e.value+=k};$('keys').append(b)}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>{x.setAttribute('aria-pressed',x==b);$('t-'+x.dataset.t).hidden=x!=b});conv()});
+$('cu').replaceChildren(new Option('Feet'));$('ct').replaceChildren(new Option('Kadi'));
+const theme=m=>{document.documentElement.dataset.mode=m;$('theme').textContent=m=='dark'?'☀ Field':'☾ Dark';store('mode',m)};
+$('theme').onclick=()=>theme(document.documentElement.dataset.mode=='dark'?'field':'dark');theme(load('mode')||'dark');
+setTimeout(()=>$('splash').remove(),3000);
+settings();build();page();const dr=load('draft');if(dr&&Date.now()-dr.t<DAY)fill(dr.v);conv();hist();
+const draft=e=>{if(e.target.closest('#t-map'))store('draft',{t:Date.now(),v:form()})};document.addEventListener('input',draft);document.addEventListener('change',draft);
+if(!window.claude){dl={save:async({filename,data})=>{const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;a.click()}};calc()}else window.claude.use('downloads').then(d=>{dl=d;calc()});
+</script></body></html>
